@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blaqo AI Chat</title>
+    <link rel="stylesheet" href="chatgpt.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Blaqo AI Chat</h1>
+        
+        <div class="info">
+            ℹ️ Using Blaqo AI - Super fast and free! Model: Llama 3.3
+        </div>
+
+        <div class="api-key-section">
+            <label for="apiKey">Blaqo API Key:</label>
+            <input type="password" id="apiKey" placeholder="gsk_..." value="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">
+        </div>
+
+        <div>
+            <label for="prompt">Your Message:</label>
+            <textarea id="prompt" placeholder="Ask anything..."></textarea>
+        </div>
+
+        <button onclick="sendMessage()" id="sendBtn">Send Message</button>
+
+        <div class="response-section">
+            <label>Response:</label>
+            <div id="response" class="response-box">Response will appear here...</div>
+        </div>
+    </div>
+
+    <script src="chatgpt.js"></script>
+</body>
+</html>
